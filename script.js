@@ -15,7 +15,7 @@
   let lang = 'sr';
   let saved = null;
   try { saved = localStorage.getItem('js-lang'); } catch (e) {}
-  lang = saved || (/^(sr|hr|bs|me|mk|sl)/i.test(navigator.language || 'sr') ? 'sr' : 'en');
+  lang = saved || 'sr';
   const setLang = (l) => {
     lang = l;
     document.documentElement.lang = l;

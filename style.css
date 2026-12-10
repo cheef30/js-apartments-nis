@@ -52,9 +52,9 @@ h2{font-size:clamp(30px,4.2vw,50px)}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:grid;grid-template-rows:1fr auto;color:#fff;overflow:hidden;background:#111}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
 @keyframes settle{from{transform:scale(1.06);opacity:.3}to{transform:none;opacity:1}}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,18,.55) 0%,rgba(10,14,18,.15) 35%,rgba(10,14,18,.35) 60%,rgba(10,14,18,.88) 100%)}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,18,.6) 0%,rgba(10,14,18,.2) 30%,rgba(10,14,18,.5) 62%,rgba(10,14,18,.92) 100%),linear-gradient(90deg,rgba(10,14,18,.55),transparent 65%)}
 .hero-inner{position:relative;align-self:end;max-width:1180px;width:100%;margin:0 auto;padding:140px var(--gut) 40px}
 .hero-kicker{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-weight:500;font-size:15px;opacity:.9}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--lamp);box-shadow:0 0 0 6px rgba(226,178,90,.25),0 0 18px var(--lamp)}
